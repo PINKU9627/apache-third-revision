@@ -1,0 +1,11 @@
+---
+- name: Allow HTTP traffic from firewall.
+  firewalld:
+    service: http
+    permanent: yes
+    state: enabled
+
+- name: Reload the firewall service.
+  service:
+    name: firewalld
+    state: reloaded

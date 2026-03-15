@@ -1,0 +1,7 @@
+---
+- name: Setting up apache web server.
+  template:
+    src: templates/index.j2
+    dest: /var/www/html/index.html
+  notify:
+    - Retsrating apache service.

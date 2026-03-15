@@ -1,0 +1,5 @@
+---
+- name: Installing apache latest packages.
+  dnf:
+    name: httpd
+    state: latest
